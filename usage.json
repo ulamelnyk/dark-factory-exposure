@@ -1,0 +1,15 @@
+{
+  "workspace": "/Users/ulianamelnyk",
+  "sessions": 6,
+  "models": {
+    "gpt-6-luna": {
+      "input": 1125559,
+      "cache_write": 0,
+      "cache_read": 70056408,
+      "output": 193698,
+      "first": "2026-12-12T18:12:52.298Z",
+      "last": "2026-12-18T17:56:06.609Z",
+      "sessions": 6
+    }
+  }
+}
